@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متابعة النادي</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/preloader.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/fitness.css">
+    <link id='favicon' rel="shortcut icon" href="assets/images/favicon.png" type="image/x-png">
+</head>
+
+<body class="fitness-page">
+    <button id="redModeToggle" class="red-toggle">وضع أحمر 🔴</button>
+    <div class="fitness-container">
+        <div class="fitness-hero">
+            <div>
+                <p class="badge">خطة ثلاثة أيام</p>
+                <h1>جدول النادي + تتبع الإنجاز</h1>
+                <p>شوف تمارين الأسبوع، علم على اللي خلصته، وراقب الحضور والغياب. كل شيء محفوظ في الجهاز حتى لو قفلت
+                    الصفحة.</p>
+                <div class="fitness-grid">
+                    <div class="fitness-card summary-card">
+                        <div>
+                            <p class="note mb-2">التقدم العام</p>
+                            <div class="stat-number" data-summary-target>0%</div>
+                            <p class="note">علامة صغيرة: حاول توصل 100% كل أسبوع.</p>
+                        </div>
+                        <div class="mini-list" id="attendanceHistory"></div>
+                    </div>
+                    <div class="fitness-card">
+                        <p class="note mb-2">لمحة سريعة</p>
+                        <div class="mini-list">
+                            <div class="mini-pill"><span>أيام الحضور</span><span id="attendedCount">0</span></div>
+                            <div class="mini-pill"><span>أيام الغياب</span><span id="missedCount">0</span></div>
+                            <div class="mini-pill"><span>نسبة الالتزام</span><span id="attendanceRate">0%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="fitness-card">
+                <div class="progress-wrapper">
+                    <div class="progress-label">
+                        <span id="progressLabel">التقدم العام: 0%</span>
+                        <span class="badge">محفوظ تلقائياً</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-bar-inner"></div>
+                    </div>
+                </div>
+                <div class="attendance">
+                    <div class="mini-list">
+                        <p class="note mb-1">سجل حضور أو غياب اليوم</p>
+                        <div class="attendance-btns">
+                            <button id="btnPresent" class="btn-present">حضرت ✅</button>
+                            <button id="btnMissed" class="btn-missed">غيبت ⏸</button>
+                            <button id="btnResetAttendance" class="btn-reset">تصفير السجل</button>
+                        </div>
+                        <p class="note">نحفظ آخر 5 أيام تلقائياً.</p>
+                    </div>
+                    <div>
+                        <p class="note mb-1">روابط سريعة</p>
+                        <div class="mini-list">
+                            <a class="mini-pill" href="index.html">↩️ الصفحة الرئيسية</a>
+                            <span class="mini-pill">📌 نصيحة: صور نتائجك كل أسبوع</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">
+            <h2>جدول التمارين</h2>
+            <span class="badge">كل خانة لها تشيك بوكس</span>
+        </div>
+        <div id="workoutDays" class="fitness-grid"></div>
+    </div>
+
+    <script src="assets/js/fitness.js"></script>
+</body>
+
+</html>

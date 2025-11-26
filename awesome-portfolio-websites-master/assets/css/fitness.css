@@ -1,0 +1,266 @@
+:root {
+  --fitness-bg: #0b132b;
+  --fitness-card: #1c2541;
+  --fitness-accent: #5bc0be;
+  --fitness-accent-strong: #3aafa9;
+  --fitness-text: #f0f4f8;
+  --fitness-danger: #e63946;
+}
+
+body.fitness-page {
+  background: radial-gradient(circle at 10% 20%, rgba(91, 192, 190, 0.12), transparent 25%),
+    radial-gradient(circle at 90% 10%, rgba(234, 88, 12, 0.12), transparent 25%),
+    radial-gradient(circle at 60% 80%, rgba(90, 103, 216, 0.1), transparent 30%),
+    var(--fitness-bg);
+  color: var(--fitness-text);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding: 40px 0 80px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.fitness-red {
+  background: #2b0000 !important;
+  color: #ffe6e6 !important;
+}
+
+.fitness-container {
+  width: min(1100px, 95%);
+  margin: 0 auto;
+}
+
+.fitness-hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.fitness-hero h1 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.fitness-hero p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.fitness-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);
+}
+
+.fitness-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(91, 192, 190, 0.15);
+  color: var(--fitness-accent);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.progress-wrapper {
+  margin: 16px 0 6px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar-inner {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #5bc0be, #3aafa9);
+  transition: width 0.25s ease;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 28px 0 14px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.workout-day {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.workout-day h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.workout-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  color: rgba(240, 244, 248, 0.8);
+  font-size: 14px;
+}
+
+.exercise-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.exercise-item:last-child {
+  border-bottom: none;
+}
+
+.exercise-item label {
+  flex: 1;
+  margin-right: 12px;
+  font-weight: 600;
+}
+
+.exercise-notes {
+  color: rgba(240, 244, 248, 0.7);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.fitness-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--fitness-accent);
+  cursor: pointer;
+}
+
+.attendance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.attendance-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.attendance button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.attendance button:active {
+  transform: translateY(1px);
+}
+
+.btn-present {
+  background: linear-gradient(135deg, #10b981, #0ea5e9);
+}
+
+.btn-missed {
+  background: linear-gradient(135deg, #f43f5e, #e11d48);
+}
+
+.btn-reset {
+  background: linear-gradient(135deg, #6b7280, #4b5563);
+}
+
+.stat-number {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.red-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(230, 57, 70, 0.3);
+  z-index: 10;
+}
+
+.red-toggle:hover {
+  opacity: 0.95;
+}
+
+.summary-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.mini-list {
+  display: grid;
+  gap: 6px;
+}
+
+.mini-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.note {
+  font-size: 13px;
+  color: rgba(240, 244, 248, 0.8);
+}
+
+@media (max-width: 850px) {
+  body.fitness-page {
+    padding-top: 70px;
+  }
+
+  .fitness-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card {
+    grid-template-columns: 1fr;
+  }
+}

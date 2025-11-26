@@ -1,0 +1,47 @@
+.gym-summary {
+  width: 90%;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px;
+  color: #e6f1ff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.gym-summary h3 {
+  margin-bottom: 12px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.gym-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.gym-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.gym-card .label {
+  color: #c7d7f2;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.gym-card .value {
+  font-weight: 800;
+  font-size: 20px;
+  color: #5bc0be;
+}
+
+.gym-summary a {
+  color: #5bc0be;
+  font-weight: 700;
+}
